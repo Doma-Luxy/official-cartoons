@@ -1,0 +1,1 @@
+{"id":"org.officialcartoons.youtube","version":"1.5.1","name":"Official Cartoons","description":"Episodes published for free on the official YouTube channels. German first.","types":["series"],"idPrefixes":["tt"],"resources":["catalog","stream"],"catalogs":[{"type":"series","id":"official-cartoons","name":"Anime & Cartoons"}]}
